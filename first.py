@@ -15,7 +15,7 @@ number2 = 3  #Float Data Type (Primitive Data Type )
 
 result = number1 + number2 #Addition of two numbers
 result1 = number1 - number2 #Subtraction of two numbers
-
+print("The sum of two numbers is:", result)
 print("The sum of your numbers is:", sum_two_numbers())
 
 print("The difference of two numbers is:", result1)
