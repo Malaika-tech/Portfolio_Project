@@ -10,7 +10,7 @@ def sum_two_numbers():
 	return number1 + number2
 
 
-number1 = 2      #integer Data Type (Primitive Data Type )
+number1 = 2      #integer Data Type 
 number2 = 3  #Float Data Type (Primitive Data Type )
 
 result = number1 + number2 #Addition of two numbers
